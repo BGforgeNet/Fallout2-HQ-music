@@ -36,16 +36,14 @@ parts:
   - id: flac
     group: pack
     label: Lossless (FLAC)
+    help: Needs the FLAC DirectShow filter, https://www.xiph.org/dshow/
     archive: fallout_music_lossless_flac.zip
     needs.settings:
       - { id: sfall.Sound.AllowDShowSound, is: [1] }
-    needs.software:
-      - { name: "the FLAC DirectShow filter", link: "https://www.xiph.org/dshow/" }
   - id: wavpack
     group: pack
     label: Lossless (WavPack)
+    help: Needs the WavPack DirectShow filter, https://www.wavpack.com/downloads.html
     archive: fallout_music_lossless_wavpack.zip
     needs.settings:
       - { id: sfall.Sound.AllowDShowSound, is: [1] }
-    needs.software:
-      - { name: "the WavPack DirectShow filter", link: "https://www.wavpack.com/downloads.html" }
