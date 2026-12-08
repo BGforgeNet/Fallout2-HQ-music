@@ -1,0 +1,51 @@
+spec: 1
+id: hqmusic
+name: HQ music
+game: fallout2
+# What ZAX needs to install the music. The version comes from the release tag. Each package is a release asset under a
+# fixed name (extra/package.sh), holding its tracks under data/sound/music/.
+
+author: BGforge
+description: Fallout 2 music at 44.1 kHz, in high quality ACM or lossless.
+homepage: https://github.com/BGforgeNet/Fallout2-HQ-music
+
+# UPU points music_path1 at data\sound\music\. RPU already ships the high quality set.
+needs.game: [fallout2upu]
+needs.sfall: "4.5.2"
+
+part-groups:
+  - { id: pack, label: Music, pick: one }
+
+parts:
+  - id: hq
+    group: pack
+    label: High quality (44.1 kHz ACM)
+    archive: fallout_music_hq.zip
+  - id: acm
+    group: pack
+    label: Lossless (ACM)
+    help: Played by the game's own decoder, so it needs no codec.
+    archive: fallout_music_lossless_acm.zip
+  - id: wav
+    group: pack
+    label: Lossless (WAV)
+    help: Uncompressed.
+    archive: fallout_music_lossless_wav.zip
+    needs.settings:
+      - { id: sfall.Sound.AllowDShowSound, is: [1] }
+  - id: flac
+    group: pack
+    label: Lossless (FLAC)
+    archive: fallout_music_lossless_flac.zip
+    needs.settings:
+      - { id: sfall.Sound.AllowDShowSound, is: [1] }
+    needs.software:
+      - { name: "the FLAC DirectShow filter", link: "https://www.xiph.org/dshow/" }
+  - id: wavpack
+    group: pack
+    label: Lossless (WavPack)
+    archive: fallout_music_lossless_wavpack.zip
+    needs.settings:
+      - { id: sfall.Sound.AllowDShowSound, is: [1] }
+    needs.software:
+      - { name: "the WavPack DirectShow filter", link: "https://www.wavpack.com/downloads.html" }

@@ -1,5 +1,12 @@
 # Changelog
 
+## Version 9
+
+- Added a lossless ACM package: plays through the game's own decoder, no codecs needed.
+- Packages hold the music under `data/sound/music/`: extract them into the game folder.
+- Package names no longer carry the version.
+- ZAX can install the music onto UPU.
+
 ## Version 8.1
 
 Added torrents to releases.

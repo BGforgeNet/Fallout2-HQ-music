@@ -12,9 +12,14 @@
 Standard Fallout 1/2 music is 22 kHz `.acm`. In this repo you can find the following alternatives:
 
 - **High quality**: 44.1 kHz `.acm`. ~350Mb. (Already included into [Restoration Project, updated](https://github.com/BGforgeNet/Fallout2_Restoration_Project)).
-- **Lossless**: highest quality there is. Wav version is uncompressed, ~1Gb. WavPack and Flac are ~0.5Gb, but require corresponding codecs.
+- **Lossless**: highest quality there is.
+  - ACM: ~0.9Gb. Plays like the original music, no codecs needed.
+  - Wav: uncompressed, ~1Gb.
+  - WavPack and Flac: ~0.5Gb, but require corresponding codecs.
 
 ## Installation
+
+[ZAX](https://github.com/BGforgeNet/zax) installs any package onto UPU in a few clicks. To install by hand:
 
 1. [Sfall](#sfall)
 1. [HQ](#hq) | [Lossless](#lossless).
@@ -35,13 +40,15 @@ Sfall is required for any HQ/Lossless option.
 ### HQ
 
 1. Download the `hq` package from the [latest release page](https://github.com/BGforgeNet/Fallout2-HQ-music/releases/latest).
-2. Extract files into `data\sound\music`.
+2. Extract it into the game folder. The music lands in `data\sound\music`.
 
 ### Lossless
 
-Same as HQ, but download the lossless package instead.
+Same as HQ, but download a lossless package instead.
 
-Also, in `ddraw.ini`, find and set the following:
+- For **ACM**, no additional configuration is required.
+
+For the other packages, in `ddraw.ini`, find and set the following:
 
 ```ini
 [Sound]
