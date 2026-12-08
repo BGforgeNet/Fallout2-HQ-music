@@ -19,7 +19,7 @@ jobs:
         run: ./extra/package.sh
 
       - name: Create torrents
-        uses: devopsx/action-torrent@18d1dfef495e73cb94093731e9e5c845653fbc11 # v1
+        uses: devopsx/action-torrent@c8f59dde14e6112d6eee08995703c06b0a1923df # v2.0.0
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           files: fallout*.zip
